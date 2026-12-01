@@ -16,6 +16,14 @@
 | ★★ | Koh, Lee, & Park (2024). Using BART to Decipher North Korean Message: An LLM-based Analysis of KCNA Texts from 1997 to 2014. Working paper (Nazarbayev Univ.) | B | ❓ (서지 기록만 확인) | ⏸ 미출간 원고(in preparation). 공개 초록 없음 |
 | ★★ | 류경아·홍건식 (2024). 김정은 시기 기후변화 담론 변화 분석: 로동신문에 나타난 성과 정당화와 한계. 『현대북한연구』 27(1), 341–388. doi:10.17321/rnks.2024.27.1.009 | B | ✅ | [008](papers/008_rodong-sinmun-climate-discourse-textmining.md) |
 | ★★ | 강경화 (2020). 토픽모델링을 통한 북한의 경제정책 동향 분석. 『스마트미디어저널』 9(4), 2020. doi:10.30693/SMJ.2020.9.4.44 (북한 학술지 『경제연구』에 LDA 적용) | B | ✅ | [009](papers/009_nk-economic-policy-lda-topic-modeling.md) |
+| ★★★ | Park, K., Song, S., Woo, D., & Oh, A. (2026). North or South? Diagnosing LLMs' Understanding of North Korean Language, Society, and Knowledge. *AACL 2026*, 408–426 (2026.aacl-long.21). **2026.11 신규** | B | ✅ | [011](papers/011_lens-llm-north-korean-understanding.md) |
+| ★★ | Chun, H. H., Lee, C., Choi, H., & Hong, C. (2024). Bridging the Linguistic Divide: Developing a North-South Korean Parallel Corpus for Machine Translation. *PACLIC 2024* (2024.paclic-1.77) | B | ✅ | [012](papers/012_nk-sk-parallel-corpus-mt.md) |
+| ★★ | Jeon, Y. & Akdemir, A. (2021). DPRK-BERT: The Supreme Language Model. arXiv:2112.00567 | B | ✅ | [013](papers/013_dprk-bert-language-model.md) |
+| ★★ | Akdemir, A., Jeon, Y., & Shibuya, T. (2022). Developing Language Resources and NLP Tools for the North Korean Language. *LREC 2022*, 5595–5600 | B | ✅ | [014](papers/014_nk-language-resources-nlp-tools.md) |
+| ★ | Kim, H., Hirasawa, T., & Komachi, M. (2020). Zero-shot North Korean to English NMT by character tokenization and phoneme decomposition. *ACL 2020 SRW* (2020.acl-srw.11) | B | ❓ (정확한 제목 확인 필요) | |
+| ★ | Besaw, C. (2020). Nuclear (e)motives: The KCNA's English language output and sentiment patterns regarding the topic of nuclear weapons. Open Nuclear Network | B | ✅ | |
+| ★ | Mercatus Center. Predicting North Korea's Policy Changes Through Propaganda: A New Open-Source Method (정책 브리프) | B | ❓ (저자·연도 확인 필요) | |
+| ★ | 로동신문 2012–2024년 기사를 FastText로 분석한 박사논문 (한국기자협회보 보도로만 확인) | B | ❓ (저자·제목 확인 필요) | |
 | ★ | 로동신문 사설·정론 텍스트마이닝 (2002–2016), 서울대 행정대학원 석사논문, 2017. hdl:10371/138219 | B | ❓ (저자 확인 필요) | |
 
 ## A. 북한의 AI·ICT 기술
